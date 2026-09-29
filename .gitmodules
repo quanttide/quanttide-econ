@@ -1,6 +1,6 @@
-[submodule "examples/default"]
-	path = examples/default
-	url = https://github.com/quanttide/quanttide-laboratory-of-economic-modeling.git
+[submodule "examples/quanttide-econ-lab"]
+	path = examples/quanttide-econ-lab
+	url = https://github.com/quanttide/quanttide-econ-lab.git
 [submodule "docs/essay"]
 	path = docs/essay
 	url = https://github.com/quanttide/quanttide-essay-of-economic-modeling.git
